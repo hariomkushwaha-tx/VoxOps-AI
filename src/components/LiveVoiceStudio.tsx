@@ -477,19 +477,19 @@ export const LiveVoiceStudio: React.FC<LiveVoiceStudioProps> = ({
       </div>
 
       {errorMsg && (
-        <div className="p-4 rounded-xl bg-red-50 border border-red-200 flex items-start justify-between gap-4">
-          <div className="flex items-start gap-3">
+        <div className="p-4 rounded-xl bg-red-50 border border-red-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="flex items-start gap-3 min-w-0">
             <AlertCircle className="w-5 h-5 text-red-600 shrink-0 mt-0.5" />
-            <div>
+            <div className="min-w-0">
               <p className="text-sm font-medium text-red-900">Call Session Notice</p>
-              <p className="text-sm text-red-700 mt-0.5">{errorMsg}</p>
+              <p className="text-sm text-red-700 mt-0.5 break-words">{errorMsg}</p>
             </div>
           </div>
           {channelMode === 'pstn' && !telephony.twilioConfigured && (
             <button
               type="button"
               onClick={onOpenSetup}
-              className="px-3 py-1.5 text-xs font-medium text-red-900 bg-white border border-red-200 rounded-lg hover:bg-red-100 whitespace-nowrap shrink-0"
+              className="px-3 py-1.5 text-xs font-medium text-red-900 bg-white border border-red-200 rounded-lg hover:bg-red-100 whitespace-nowrap shrink-0 self-start sm:self-center"
             >
               View Twilio Setup
             </button>
