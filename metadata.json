@@ -1,0 +1,6 @@
+{
+  "name": "VoxOps AI",
+  "description": "Real-time Twilio Voice AI Agent operations platform with bidirectional PSTN media streaming, live browser voice studio, and autonomous CRM tool execution.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
